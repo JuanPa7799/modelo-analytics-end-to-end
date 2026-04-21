@@ -1,0 +1,16 @@
+__pycache__/
+.venv/
+env/
+*.pyc
+/.vscode/
+data/processed/
+reports/*.csv
+images/*.png
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+data/raw/
+data/interim/
+*.sqlite
+*.db
